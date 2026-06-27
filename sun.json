@@ -1,0 +1,364 @@
+{
+  "id": "sun-mkstra",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@mkstra Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_444e8e77f821",
+    "display_name": "mkstra",
+    "user_id": "@mkstra",
+    "description": "Community Archive-derived proof-of-search sun for @mkstra.",
+    "document_count": 92,
+    "word_count": 1781,
+    "active_days": 62,
+    "emissions": [
+      "Yes",
+      "Instead",
+      "Great",
+      "Bad",
+      "Good",
+      "Literature"
+    ],
+    "generated_at": "2026-06-27T16:41:25.735778+00:00",
+    "color": "#f59e0b",
+    "mass": 7.485
+  },
+  "planets": [
+    {
+      "id": "planet_15fc21c3a821",
+      "name": "Yes",
+      "summary": "Archive cluster around yes: 72 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "yes",
+        "thanks",
+        "context",
+        "most",
+        "true"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f33f6fa4558d",
+          "title": "Yes receipt from 2021-12-07",
+          "excerpt": "The idea of semantically structuring research findings (text) is a seductive siren call and there's many shipwrecks. So if this report helps to prevent just a single one from happening in the future I'm happy with it. https://t.co/OKiI18kK9t",
+          "source_document_id": "1468334495426174976",
+          "timestamp": "2021-12-07T21:39:58+00:00",
+          "url": "https://x.com/mkstra/status/1468334495426174976",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yes, thanks, context, most."
+        },
+        {
+          "id": "art_d94e0ec90a8b",
+          "title": "Yes receipt from 2022-01-31",
+          "excerpt": "I've bio-pilled a few SWE friends and know a dozen more that would take a pay cut to go into bio/research software if it was seen as a valid \"cool\" career with a clear path and enough salary to build a family eventually https://t.co/C98yiJEw8U",
+          "source_document_id": "1488002103012327424",
+          "timestamp": "2022-01-31T04:12:01+00:00",
+          "url": "https://x.com/mkstra/status/1488002103012327424",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yes, thanks, context, most."
+        },
+        {
+          "id": "art_2f8619c3d6b9",
+          "title": "Yes receipt from 2019-03-17",
+          "excerpt": "@_ericelliott Except if that language is Java.\n...I have a feeling I will regret this tweet",
+          "source_document_id": "1107398624688947202",
+          "timestamp": "2019-03-17T21:49:41+00:00",
+          "url": "https://x.com/mkstra/status/1107398624688947202",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yes, thanks, context, most."
+        },
+        {
+          "id": "art_6cc8d3123c51",
+          "title": "Yes receipt from 2021-12-07",
+          "excerpt": "some takeouts: https://t.co/kwjsI9knjf",
+          "source_document_id": "1468334492100096001",
+          "timestamp": "2021-12-07T21:39:57+00:00",
+          "url": "https://x.com/mkstra/status/1468334492100096001",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yes, thanks, context, most."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_2d0fb610f311",
+      "proof_score": 0.779,
+      "mass": 21.275,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_714a43cdeed3",
+      "name": "Instead",
+      "summary": "Archive cluster around instead: 5 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "instead",
+        "bgavran3",
+        "along",
+        "actual",
+        "rabbit"
+      ],
+      "artifacts": [
+        {
+          "id": "art_4e60217886ee",
+          "title": "Instead receipt from 2021-12-08",
+          "excerpt": "@jungofthewon @richardbatty_ @elicitorg other than a fire hiphop album I'd spend some time getting deep expertise in a bio vertical and then start an actual biotech/bioinformatics company instead of doing meta-science AI.",
+          "source_document_id": "1468730945876361218",
+          "timestamp": "2021-12-08T23:55:19+00:00",
+          "url": "https://x.com/mkstra/status/1468730945876361218",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: instead, bgavran3, along, actual."
+        },
+        {
+          "id": "art_9d338bb5bcff",
+          "title": "Instead receipt from 2023-03-01",
+          "excerpt": "@deforum_art @_pxlpshr @i_shanshanshan Since deforum is supposed to be a tool for artists it'd be best to highlight submissions that have actual artistic value, style, soul and a story instead of a deluge of uninspired tweening",
+          "source_document_id": "1631031604368875520",
+          "timestamp": "2023-03-01T20:40:12+00:00",
+          "url": "https://x.com/mkstra/status/1631031604368875520",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: instead, bgavran3, along, actual."
+        },
+        {
+          "id": "art_f0803d0d8143",
+          "title": "Instead receipt from 2020-06-04",
+          "excerpt": "@bgavran3 @BartoszMilewski Classical music instruments are usually optimized for pros and not beginners.\n\nWe've been building them for millennia so the design must have hit an optima along some dimension(s). I guess innovations will be along the tech instead of the \"shape\" axis - eg electric guitar",
+          "source_document_id": "1268566645661929475",
+          "timestamp": "2020-06-04T15:33:51+00:00",
+          "url": "https://x.com/mkstra/status/1268566645661929475",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: instead, bgavran3, along, actual."
+        },
+        {
+          "id": "art_0af4e92d5c6c",
+          "title": "Instead receipt from 2022-04-08",
+          "excerpt": "@juan_cambeiro not an EA criticism directly but back in the day when @80000Hours wrote on their site that you shouldn't become an artist bc \"there's enough art already\" and instead go be a lawyer or early startup employee - no matter your innate proclivities and tendencies - was bad advice imo",
+          "source_document_id": "1512282233725341700",
+          "timestamp": "2022-04-08T04:12:36+00:00",
+          "url": "https://x.com/mkstra/status/1512282233725341700",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: instead, bgavran3, along, actual."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_261b695a5a63",
+      "proof_score": 0.529,
+      "mass": 15.661,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_5b6346de4deb",
+      "name": "Great",
+      "summary": "Archive cluster around great: 5 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "great",
+        "made",
+        "musical",
+        "pitch",
+        "detection"
+      ],
+      "artifacts": [
+        {
+          "id": "art_398378b2cb75",
+          "title": "Great receipt from 2022-04-25",
+          "excerpt": "\"why would any machine learning researcher want to work at something that isn’t at the forefront of generalization capability? \". Great read https://t.co/ab4vePUzCP https://t.co/lKYBEPB6Lc",
+          "source_document_id": "1518632163163267073",
+          "timestamp": "2022-04-25T16:44:57+00:00",
+          "url": "https://x.com/mkstra/status/1518632163163267073",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: great, made, musical, pitch."
+        },
+        {
+          "id": "art_b8a13076c8a9",
+          "title": "Great receipt from 2020-05-25",
+          "excerpt": "I made a musical pitch detection algorithm when I started out to code 3 years ago. It detects notes and chords in &lt;20ms.\n\nI built this interactive spectrogram with it:\nhttps://t.co/9jtWQJL6Nw\n\nIt's great for music apps. If there's interest I can refactor it into a clean library https://t.co/oOQTJNJi4W",
+          "source_document_id": "1264967404502814721",
+          "timestamp": "2020-05-25T17:11:45+00:00",
+          "url": "https://x.com/mkstra/status/1264967404502814721",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: great, made, musical, pitch."
+        },
+        {
+          "id": "art_4acda86fa5f4",
+          "title": "Great receipt from 2021-04-08",
+          "excerpt": "@LaptopLifeLisa @RoamResearch https://t.co/F7HLDvztwJ by @rmhsilva has some great export features",
+          "source_document_id": "1380107426297434113",
+          "timestamp": "2021-04-08T10:37:06+00:00",
+          "url": "https://x.com/mkstra/status/1380107426297434113",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: great, made, musical, pitch."
+        },
+        {
+          "id": "art_b3c95814d81d",
+          "title": "Great receipt from 2021-12-08",
+          "excerpt": "@RaulREsteban Causaly is great - Yiannis is the exceptional person I mentioned in the last part. Iris ai is a joke. BenchSci and EpistemicAI idk. \n\nIt's unclear what % of revenue comes from API-ing the public literature vs consulting, custom software etc.",
+          "source_document_id": "1468629289545261058",
+          "timestamp": "2021-12-08T17:11:23+00:00",
+          "url": "https://x.com/mkstra/status/1468629289545261058",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: great, made, musical, pitch."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_8e09d301c3cc",
+      "proof_score": 0.529,
+      "mass": 14.626,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_8cd5e658bb5d",
+      "name": "Bad",
+      "summary": "Archive cluster around bad: 3 posts; 3 quote-backed receipts pinned.",
+      "top_terms": [
+        "bad",
+        "didn",
+        "labor",
+        "expect",
+        "post"
+      ],
+      "artifacts": [
+        {
+          "id": "art_e6e8b56bfc9f",
+          "title": "Bad receipt from 2021-12-07",
+          "excerpt": "@s_r_constantin I went in with the prior that it's really bad and was still surprised by how bad it actually was",
+          "source_document_id": "1468352280281767936",
+          "timestamp": "2021-12-07T22:50:38+00:00",
+          "url": "https://x.com/mkstra/status/1468352280281767936",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: bad, didn, labor, expect."
+        },
+        {
+          "id": "art_3e6854c45d34",
+          "title": "Bad receipt from 2020-10-30",
+          "excerpt": "didn't expect a post about category theory to make the link between slave labor and bad infrastructure tooling for me\n\n\"[...] the Greeks didn’t need technology because they had access to cheap labor through slavery.\" \n\nhttps://t.co/dTwcNxDlrK",
+          "source_document_id": "1322302840530939904",
+          "timestamp": "2020-10-30T22:22:19+00:00",
+          "url": "https://x.com/mkstra/status/1322302840530939904",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: bad, didn, labor, expect."
+        },
+        {
+          "id": "art_34408df4a970",
+          "title": "Bad receipt from 2022-05-07",
+          "excerpt": "@erikphoel I remember when Breaking Bad was THE show. One time we had a fire alarm in our apartment complex and people didn't want to leave because it was in the midst of a season finale. Outside everyone was talking about it. It felt like we shared something meaningful together",
+          "source_document_id": "1522783908038803456",
+          "timestamp": "2022-05-07T03:42:30+00:00",
+          "url": "https://x.com/mkstra/status/1522783908038803456",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: bad, didn, labor, expect."
+        }
+      ],
+      "artifact_count": 3,
+      "receipt_id": "rcpt_cfdb02144668",
+      "proof_score": 0.489,
+      "mass": 14.046,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_22b1cef96771",
+      "name": "Good",
+      "summary": "Archive cluster around good: 4 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "rmhsilva",
+        "looks",
+        "played",
+        "around"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f1d9429a40e0",
+          "title": "Good receipt from 2023-03-01",
+          "excerpt": "@deforum_art @_pxlpshr @i_shanshanshan else people might think that's the only thing the tool is good for - no offense",
+          "source_document_id": "1631031951401406466",
+          "timestamp": "2023-03-01T20:41:34+00:00",
+          "url": "https://x.com/mkstra/status/1631031951401406466",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, rmhsilva, looks, played."
+        },
+        {
+          "id": "art_e53cce280849",
+          "title": "Good receipt from 2021-01-07",
+          "excerpt": "@rmhsilva Looks good. Have you played around with https://t.co/5Ufuhxsm1h for SWE diagrams? I never got the hang of it",
+          "source_document_id": "1347178971528626179",
+          "timestamp": "2021-01-07T13:51:10+00:00",
+          "url": "https://x.com/mkstra/status/1347178971528626179",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, rmhsilva, looks, played."
+        },
+        {
+          "id": "art_2fda32c7e281",
+          "title": "Good receipt from 2021-12-09",
+          "excerpt": "@RaulREsteban @_nference @ScienceDotIO good point, the NLP pipelines and user base are somewhat extendable",
+          "source_document_id": "1468849276776116227",
+          "timestamp": "2021-12-09T07:45:32+00:00",
+          "url": "https://x.com/mkstra/status/1468849276776116227",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, rmhsilva, looks, played."
+        },
+        {
+          "id": "art_4e22043fb01a",
+          "title": "Good receipt from 2022-05-07",
+          "excerpt": "@nterminus @warpdotdev same. it’s been good except the autocomplete is sometimes off a bit",
+          "source_document_id": "1522735954770812929",
+          "timestamp": "2022-05-07T00:31:57+00:00",
+          "url": "https://x.com/mkstra/status/1522735954770812929",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, rmhsilva, looks, played."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_f117493d86e4",
+      "proof_score": 0.511,
+      "mass": 12.614,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_56849f841a60",
+      "name": "Literature",
+      "summary": "Archive cluster around literature: 3 posts; 3 quote-backed receipts pinned.",
+      "top_terms": [
+        "literature",
+        "working",
+        "knowledge",
+        "academic",
+        "tiny"
+      ],
+      "artifacts": [
+        {
+          "id": "art_49129fe64100",
+          "title": "Literature receipt from 2021-12-07",
+          "excerpt": "I spent months working on domain-specific search engines and knowledge discovery apps for biomedicine and eventually figured that synthesizing \"insights\" or building knowledge graphs by machine-reading the academic literature (papers) is *barely useful* :\nhttps://t.co/eciOg30Odc",
+          "source_document_id": "1468334482113523716",
+          "timestamp": "2021-12-07T21:39:55+00:00",
+          "url": "https://x.com/mkstra/status/1468334482113523716",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: literature, working, knowledge, academic."
+        },
+        {
+          "id": "art_35b3bb6ce0b7",
+          "title": "Literature receipt from 2021-12-07",
+          "excerpt": "TL;DR: Discovering relevant literature, compiling evidence, finding mechanisms etc. is a tiny tiny percentage of actual life science R&amp;D\n\nNobody makes any actual $$$ automating parts of literature review: https://t.co/heMCROHXY5",
+          "source_document_id": "1468334485951311872",
+          "timestamp": "2021-12-07T21:39:56+00:00",
+          "url": "https://x.com/mkstra/status/1468334485951311872",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: literature, working, knowledge, academic."
+        },
+        {
+          "id": "art_7eead0de002a",
+          "title": "Literature receipt from 2021-12-08",
+          "excerpt": "@RaulREsteban just academic literature doesn't give you a moat. @_nference and @ScienceDotIO are doing it right by working with healthcare documents (sometimes with exclusive access to partner datasets)",
+          "source_document_id": "1468729364523065344",
+          "timestamp": "2021-12-08T23:49:02+00:00",
+          "url": "https://x.com/mkstra/status/1468729364523065344",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: literature, working, knowledge, academic."
+        }
+      ],
+      "artifact_count": 3,
+      "receipt_id": "rcpt_988219cacf78",
+      "proof_score": 0.489,
+      "mass": 13.63,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
